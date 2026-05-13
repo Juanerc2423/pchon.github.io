@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ideas del Método Científico</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#636363;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:40px;
+  overflow-x:auto;
+}
+
+h1{
+  margin-bottom:50px;
+  font-size:3rem;
+  color:#222;
+  letter-spacing:2px;
+}
+
+.mapa{
+  position:relative;
+  width:1200px;
+  height:800px;
+}
+
+.idea{
+  position:absolute;
+  width:260px;
+  min-height:170px;
+  background:#e8f0e8;
+  border:4px solid #222;
+  border-radius:50px;
+  padding:30px 20px;
+  transition:0.3s ease;
+  cursor:pointer;
+  box-shadow:6px 6px 0px rgba(0,0,0,0.15);
+}
+
+.idea:hover{
+  transform:scale(1.08);
+  z-index:5;
+}
+
+.idea{
+  background:white;
+  border:3px dashed #222;
+  border-radius:25px;
+  min-height:180px;
+  padding:20px;
+  position:relative;
+  transition:0.4s ease;
+  cursor:pointer;
+  box-shadow:8px 8px 0px #222;
+}
+
+.idea:hover{
+  transform:translateY(-10px) rotate(-1deg);
+}
+
+.numero{
+  position:absolute;
+  top:-18px;
+  left:-18px;
+  width:45px;
+  height:45px;
+  background:#222;
+  color:white;
+  border-radius:50%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-weight:bold;
+  font-size:1.2rem;
+}
+
+.dibujo{
+  font-size:2rem;
+  text-align:center;
+  margin-top:15px;
+}
+
+.texto{
+  margin-top:20px;
+  color:#333;
+  line-height:1.5;
+  max-height:0;
+  overflow:hidden;
+  transition:max-height 0.5s ease;
+}
+
+.idea:hover .texto{
+  max-height:300px;
+}
+
+.idea::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:25px;
+  background:rgba(255,255,0,0.08);
+  opacity:0;
+  transition:0.3s;
+}
+
+.idea:hover::before{
+  opacity:1;
+}
+
+@media(max-width:900px){
+  .mapa{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Ideas del Método Científico</h1>
+
+<div class="mapa">
+
+  <div class="idea">
+    <div class="numero">1</div>
+    <div class="dibujo">Observación</div>
+    <div class="texto">
+      Todo empieza observando algo raro o interesante. Básicamente: “¿y esta vaina por qué pasa?”.
+    </div>
+  </div>
+
+  <div class="idea">
+    <div class="numero">2</div>
+    <div class="dibujo">hipotesis</div>
+    <div class="texto">
+      Se crea una pregunta para entender el problema y buscar posibles respuestas.
+    </div>
+  </div>
+
+  <div class="idea">
+    <div class="numero">3</div>
+    <div class="dibujo">idea</div>
+    <div class="texto">
+      Se propone una idea o hipótesis que podría explicar lo observado.
+    </div>
+  </div>
+
+  <div class="idea">
+    <div class="numero">4</div>
+    <div class="dibujo">experimentar</div>
+    <div class="texto">
+      Llegó el momento de experimentar y comprobar si la hipótesis sirve o se cae sola.
+    </div>
+  </div>
+
+  <div class="idea">
+    <div class="numero">5</div>
+    <div class="dibujo">resultados</div>
+    <div class="texto">
+      Los resultados se analizan para identificar patrones, errores o descubrimientos.
+    </div>
+  </div>
+
+  <div class="idea">
+    <div class="numero">6</div>
+    <div class="dibujo">conclusión</div>
+    <div class="texto">
+      Finalmente se obtiene una conclusión y se decide si la hipótesis era correcta o puro humo científico.
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
+```
